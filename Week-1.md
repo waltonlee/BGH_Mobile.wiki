@@ -19,4 +19,6 @@ The app would make use of GPS.
 
 Briefly describe any limitations each team member may feel that will hold back progress.
 
+Potentially the largest challenge/limitation we may run into is our aim to link the mobile application to the currently up-and-running web-app. This involves linking the database and backend services are all communicating with each other properly.
+
 Briefly describe how your team plans to market or advertise the app.
