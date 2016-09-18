@@ -1,16 +1,21 @@
-Briefly explain the need for the app (the "what")
+BigGameHunter is a community building app for university campuses where users can find people who enjoy playing the same kinds of games e.g. video games, board games or sports. Users can create events for certain gametypes, notifying other people who enjoy playing that game. There is a parallel web-app hosted at biggamehunter.herokuapp.com
 
-List the stakeholders and customers of the apps (the "who")
+The target audience of BGH are University students who enjoy playing sports or games and wish to find others with similar interests.
 
-Using wireframes, sketch the most important views of the app.
+* Using wireframes, sketch the most important views of the app.
 
-Diagram or sketch the architecture of the platform. The platform is what that powers the app. It is very difficult to build an app without any dependencies. An example is Instagram. Read about what powers Instagram: http://instagram-engineering.tumblr.com/post/13649370142/what-powers-instagram-hundreds-of-instances
+* Diagram or sketch the architecture of the platform. The platform is what that powers the app. It is very difficult to build an app without any dependencies. An example is Instagram. Read about what powers Instagram: http://instagram-engineering.tumblr.com/post/13649370142/what-powers-instagram-hundreds-of-instances
 
-List and briefly describe the core functionality of the app, the most important functions and transactions of the app.
+Database: PostGresQL
+Dependencies/APIs: Google Maps, Devise (Account Handling), Redis & Resque (Backgrounding & Emails).
+
+The app will primarily allow users to register accounts, create game instances denoting type of game, location and start/end times. Additionally, users will get a notification when a person they are following makes a game or a game that they like has a new instance made. Users can view games either in a list or on a map. They can then join games.
 
 List and briefly describe the secondary functionality of the app, the functions and transactions of the app that are nice to have only if time allows.
 
-List the features on a mobile device that the app will use (e.g., camera, GPS, SMS, flashlight).
+Secondary features include sending emails when a relevant activity occurs. Additionally, games can be described as having not enough people and users can join the game to fill up the game.
+
+The app would make use of GPS.
 
 Briefly describe any limitations each team member may feel that will hold back progress.
 
