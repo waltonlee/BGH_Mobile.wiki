@@ -20,4 +20,6 @@ The app would make use of GPS.
 
 Potentially the largest challenge/limitation we may run into is our aim to link the mobile application to the currently up-and-running web-app. This involves linking the database and backend services are all communicating with each other properly.
 
+For me, Derek, it's also going to be a challenge to thoroughly understand the pre-existing codebase that powers the web interface for this application.
+
 We hope to start by pitching the app to local campus groups so that they can use its functionality to help plan and organize their upcoming events.
