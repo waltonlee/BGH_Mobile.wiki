@@ -2,6 +2,12 @@ BigGameHunter is a community building app for university campuses where users ca
 
 The target audience of BGH are University students who enjoy playing sports or games and wish to find others with similar interests.
 
+[[images/add_game.png]]
+[[images/game_description.png]]
+[[images/list_view.png]]
+[[images/map_view.png]]
+[[images/notifications.png]]
+
 * Using wireframes, sketch the most important views of the app.
 
 * Diagram or sketch the architecture of the platform. The platform is what that powers the app. It is very difficult to build an app without any dependencies. An example is Instagram. Read about what powers Instagram: http://instagram-engineering.tumblr.com/post/13649370142/what-powers-instagram-hundreds-of-instances
