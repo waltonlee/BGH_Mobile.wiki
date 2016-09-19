@@ -2,11 +2,9 @@ BigGameHunter is a community building app for university campuses where users ca
 
 The target audience of BGH are University students who enjoy playing sports or games and wish to find others with similar interests.
 
-[[images/add_game.png | height = 100px]]
-[[images/game_description.png]]
-[[images/list_view.png]]
-[[images/map_view.png]]
-[[images/notifications.png]]
+[[images/add_game.png | height = 256px]][[images/game_description.png| height = 256px]]
+[[images/list_view.png | height = 256px]][[images/map_view.png | height = 256px]]
+[[images/notifications.png | height = 256px]]
 
 * Using wireframes, sketch the most important views of the app.
 
