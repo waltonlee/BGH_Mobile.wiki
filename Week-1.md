@@ -4,7 +4,6 @@ The target audience of BGH are University students who enjoy playing sports or g
 
 [[images/add_game.png | height = 256px]][[images/game_description.png| height = 256px]]
 [[images/list_view.png | height = 256px]][[images/map_view.png | height = 256px]]
-[[images/notifications.png | height = 256px]]
 
 * Using wireframes, sketch the most important views of the app.
 
