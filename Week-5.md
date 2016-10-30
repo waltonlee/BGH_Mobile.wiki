@@ -1,0 +1,1 @@
+Preparing the Server to accept Mobile App authentications so we can begin to allow mobile app users to submit content to the application
