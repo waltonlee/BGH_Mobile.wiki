@@ -1,4 +1,4 @@
-! Progress
+# Progress
 
 After finishing work on an MVP for the previous week, we decided to make lighten the focus on development a little bit this week.
 
