@@ -6,6 +6,8 @@ Twitter Fabric based on Crashalytics is a dynamic testing framework that monitor
 
 Additionally, we used Brakeman, a static testing gem for monitoring security flaws in rails applications which we built our backend on. The report returned a few errors but for the most part they are legacy errors involved with the version of rails and the gem itself.
 
+Unit testing allowed use to ensure that the Infowindows we were creating for markers contained the information that we wanted them to in the correct locations. As we expand the UI that gets generated we will increase the number of tests.
+
 ##Moving Forward
 
 In these coming few weeks, we plan to increase the amount of functionality in our application before we push the preliminary version to the app store.
