@@ -1,1 +1,8 @@
-Testing
+This week we focused on static and dynamic testing of our app. We used four different testing tools to gauge the code quality, correctness and security of our app. They are as follows: Android Lint, Twitter Fabric, Brakeman and mock unit testing.
+
+The Android Lint program performs a static analysis of the project code for correctness. The initial issue we had when we ran lint pointed to an improperly referenced library which we dealt with pretty easy.
+
+Twitter Fabric based on Crashalytics is a dynamic testing framework that monitors our app in real time, looking for crashes and their potential causes.
+
+Additionally, we used Brakeman, a static testing gem for monitoring security flaws in rails applications which we built our backend on. The report returned a few errors but for the most part they are legacy errors involved with the version of rails and the gem itself.
+
